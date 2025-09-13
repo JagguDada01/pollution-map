@@ -30,5 +30,5 @@ pip install dash plotly pandas
 ```
 ▶️ Run the Application
 ```
-python3 rew_pollution_map.py
+python3 raw_pollution_map.py
 ```
